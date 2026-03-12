@@ -1,0 +1,28 @@
+{
+  "name": "typescript-large-scale-architecture",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "ts-node src/app.ts",
+    "build": "tsc",
+    "dev": "ts-node src/app.ts"
+  },
+  "description": "Example code for the book.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/python8787/typescript-large-scale-architecture-book.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/python8787/typescript-large-scale-architecture-book/issues"
+  },
+  "homepage": "https://github.com/python8787/typescript-large-scale-architecture-book#readme",
+  "dependencies": {
+    "@types/node": "^25.5.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
